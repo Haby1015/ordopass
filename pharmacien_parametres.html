@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paramètres - Pharmacien | OrdoPass</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dashboard-page">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">
+      <i class="fa-solid fa-prescription-bottle-medical"></i> ORDO<span>PASS</span>
+    </div>
+    <nav><a href="pharmacien_dashboard.html" class="active"><i class="fa-solid fa-file-medical"></i> <span>Ordonnances</span></a>
+      <a href="pharmacien_stock.html"><i class="fa-solid fa-boxes-stacked"></i> <span>Gestion Stock</span></a>
+      <a href="pharmacien_facturation.html"><i class="fa-solid fa-file-invoice-dollar"></i> <span>Facturation</span></a>
+      <a href="pharmacien_ordonnance_detail.html"><i class="fa-solid fa-download"></i> <span>Récupération</span></a>
+      <a href="pharmacien_parametres.html"><i class="fa-solid fa-gear"></i> <span>Paramètres</span></a>
+      <a href="pharmacien_messagerie.html"><i class="fa-solid fa-gear"></i> <span>Messagerie</span></a>
+      <a href="#" id="logout"><i class="fa-solid fa-right-from-bracket"></i> <span>Déconnexion</span></a>
+
+      <a href="login.html"><i class="fa-solid fa-right-from-bracket"></i> Déconnexion</a>
+    </nav>
+  </aside>
+
+  <!-- Main -->
+  <main class="main-area">
+    <header class="topbar">
+      <h1><i class="fa-solid fa-gear"></i> Paramètres du compte</h1>
+    </header>
+
+    <section class="content">
+      <div class="card">
+        <h2>Mon profil</h2>
+        <form>
+          <div class="form-group">
+            <label>Nom de la pharmacie</label>
+            <input type="text" value="Pharmacie Centrale Liberté 6">
+          </div>
+          <div class="form-group">
+            <label>Identifiant pharmacien</label>
+            <input type="text" value="PHARM-SEN-0123" readonly>
+          </div>
+          <div class="form-group">
+            <label>Responsable</label>
+            <input type="text" value="M. Abdoulaye Seck">
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" value="contact@pharmacie-liberte6.sn">
+          </div>
+          <div class="form-group">
+            <label>Téléphone</label>
+            <input type="text" value="+221 77 456 78 90">
+          </div>
+          <div class="form-group">
+            <label>Adresse</label>
+            <input type="text" value="Liberté 6, Dakar">
+          </div>
+
+          <button type="submit" class="btn-primary">Modifier mes informations</button>
+        </form>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
